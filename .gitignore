@@ -1,0 +1,26 @@
+# Only source files belong in this repository
+.build/
+dist/
+.vs/
+bin/
+obj/
+sandbox/
+data/
+web/
+*.exe
+*.dll
+*.lnk
+*.db*
+*.sqlite*
+*.json
+*.csv
+*.tmp
+*.log
+*.zip
+*.pdb
+*.user
+.env*
+*.txt
+!test.txt
+!third-party/*.txt
+

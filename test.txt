@@ -1,0 +1,80 @@
+typeof submit==='function' && !demo && rows.length===1 && rows[0].t==='早餐' && rows[0].n===10
+window.tap=a=>document.querySelector('[data-a="'+a+'"]').click();true
+tap('data');$('#storagePanel').innerText.includes('SQLite')&&storageState.version==='2.0.0'&&storageState.info.includes('迁移')
+!settings
+tap('about');modal.innerText.includes('2.0.0')
+tap('notices');true
+modal.innerText.includes('Microsoft')&&modal.innerText.includes('Redistribution')
+tap('about');tap('data');modal.querySelector('[data-a=demo]').click();demo && rows.length>0
+!preview
+tap('page:2');$('.scale')!==null
+rankMode==='c'&&$('.rankGroup .title').textContent==='餐饮'&&$('.rankGroup .amount').textContent===cash(sum(monthRows().filter(e=>e.c===0)))
+$('.rankGroup summary').click();$('.rankGroup[open] .rankItems').textContent.includes('午餐')&&$('.rankGroup[open] .rankItems').textContent.includes('晚餐')
+!analysis
+tap('rank:t');!$('.rankGroup')&&$('#ranking').textContent.includes('午餐')&&$('#ranking').textContent.includes('晚餐')
+tap('rank:c');$('.rankGroup')!==null
+tap('demo');!demo
+tap('data');tap('memo');$('#memoText').value===''&&modal.querySelector('[data-a=memoPreview]').disabled&&getComputedStyle(modal,'::backdrop').backdropFilter==='none'
+!memoInput
+tap('memoExample');!modal.querySelector('[data-a=memoSave]')&&modal.innerText.includes('38.50')
+tap('memoBack');$('#memoText').value===''&&rows.length===1
+$('#memoText').value='1月1日 午餐 15';$('#memoText').dispatchEvent(new Event('input'));tap('memoExample');tap('memoBack');$('#memoText').value==='1月1日 午餐 15'
+tap('close');tap('data');modal.querySelector('[data-a=demo]').click();demo
+tap('page:1');$('.calcell')!==null
+!month
+tap('day:'+today());page===0
+~1370
+!small
+tap('demo');!demo
+window.imageAsset=new Image();imageAsset.onload=()=>{let canvas=document.createElement('canvas');canvas.width=canvas.height=256;canvas.getContext('2d').drawImage(imageAsset,0,0,256,256);window.png=canvas.toDataURL()};imageAsset.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(logo.replace('<svg','<svg width="256" height="256"'));true
+typeof window.png==='string'
+@logo
+auto('买早餐')===0&&auto('打车')===2&&auto('买电影票')===3&&auto('买衣服')===1&&auto('买药')===5&&auto('地铁')===2&&auto('晚餐')===0&&auto('午餐')===0
+jump('2024-02-29');allDays().length===29&&date==='2024-02-29'
+window.addTest=(t,n)=>{$('#item').value=t;$('#money').value=n;$('#add').requestSubmit()};true
+addTest('无效','12.222');saving===false&&!!$('#err').textContent
+commit([],'reset');true
+addTest('早餐','0.10');true
+saving===false&&rows.length===1&&rows[0].n===10
+addTest('午餐','0.20');true
+sum(daily())===30&&sum(monthRows())===30
+tap('week:7');date==='2024-03-07'&&sum(monthRows())===0
+addTest('电影票','55.90');true
+sum(daily())===5590&&sum(monthRows())===5590&&rows[2].c===3
+tap('edit:'+rows[2].id);$('#editMoney').value='30.99';$('#editDate').value='2024-02-18';$('#editType').value='7';tap('update:'+rows[2].id);true
+sum(monthRows())===3129&&sum(daily())===3099&&auto('电影票')===7
+tap('page:1');$('#search').value='早餐';$('#search').dispatchEvent(new Event('input',{bubbles:true}));$('#results').querySelectorAll('.entry').length===1
+tap('page:2');tap('filter:7');modal.open&&modal.querySelectorAll('.entry').length===1
+tap('del:'+rows[2].id);tap('remove:'+rows[2].id);true
+rows.length===2&&sum(monthRows())===30&&csv().includes('"午餐",餐饮,0.20')
+tap('page:0');tap('data');receive('preview','{}');!!modal.querySelector('.error').textContent
+receive('preview',JSON.stringify({version:1,rows:rows.slice(0,1)}));tap('restore');true
+saving===false&&rows.length===1&&sum(rows)===10
+tap('data');modal.querySelector('[data-a=demo]').click();demo
+tap('demo');!demo&&rows.length===1&&sum(rows)===10
+
+parseMemo('2025-02-08 日用品 ¥1,235.90',2026,[]).list[0].t==='日用品'
+parseMemo('2024年2月29日 早餐：8.5元 午餐20元 晚餐15.6',2026,[]).list.map(x=>x.n).join(',')==='850,2000,1560'
+parseMemo('12月\n15日 地铁4\n16号 午餐 18',2025,[]).list.map(x=>x.d).join(',')==='2025-12-15,2025-12-16'
+parseMemo('12.15早餐8午餐15 晚饭20',2026,[]).list.length===3
+parseMemo('1/1 午餐 14\n2025/2/29 晚餐 100\n早餐 10\n2026-04-31 餐 99',2025,[]).list.length===1
+parseMemo('12/15 退款 55\n合计100\n小计20\n晚餐10.123\n收入50\n买药-12\n奶茶0\n午餐 2份 35',2025,[]).list.length===0
+parseMemo('2025.12.31 晚餐 20\n2026.1.1 午餐 50',2026,[]).list[1].d==='2026-01-01'
+tap('data');tap('memo');!!$('#memoText')
+window.example='2024年2月29日\n早餐 0.10\n午餐 22.5 元\n地铁4，电影票 35\n合计 61.6\n3/1 咖啡 16\n晚餐：35.8元\n晚餐 35.80';$('#memoText').value=example;$('#memoText').dispatchEvent(new Event('input'));tap('memoPreview');importDraft.list.length===7&&importDraft.issues.length===1&&importDraft.list.filter(x=>x.take).length===5
+!memo
+tap('memoBack');$('#memoText').value===example
+tap('memoPreview');$('#selectFresh').click();modal.querySelector('[data-a=memoSave]').disabled
+$('#selectFresh').click();$('#memoSum').textContent.includes('113.30')&&sum(rows)===10
+tap('memoSave');true
+saving===false&&rows.length===6&&sum(rows)===11340&&date==='2024-03-01'&&sum(monthRows())===5180&&sum(daily('2024-02-29'))===6160
+tap('data');tap('memo');$('#memoText').value=example;$('#memoText').dispatchEvent(new Event('input'));tap('memoPreview');modal.querySelector('[data-a=memoSave]').disabled&&importDraft.list.every(x=>!x.take)
+tap('close');true
+rows.length===6&&sum(rows)===11340
+commit(rows.slice(0,1),'reset');true
+rows.length===1&&sum(rows)===10
+window.mixed=parseMemo('11月8日：\n牙刷+毛巾：32.9元\n公交：3元\n公交：2\n共享单车：2.50元',2023,[]);mixed.list.length===4&&sum(mixed.list)===4040&&mixed.list[0].t==='牙刷+毛巾'&&mixed.list[3].c===2&&mixed.list.every(x=>x.take)
+tap('data');tap('memo');$('#memoText').value='11月8日：\n牙刷+毛巾：32.9元\n公交：3元\n公交：2';$('#memoYear').value='2023';$('#memoText').dispatchEvent(new Event('input'));tap('memoPreview');importDraft.list.length===3&&importDraft.list[0].d==='2023-11-08'
+window.catPick=modal.querySelector('[data-cat]');catPick.value='1';catPick.dispatchEvent(new Event('change',{bubbles:true}));importDraft.list[0].c===1
+tap('close');sum(rows)===10
+
